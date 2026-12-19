@@ -193,21 +193,21 @@ footer #tools input[hidden]{display:none!important}
 </script><script>(function(){
  var N=16,DIR='parts/973c7c1a8332/',LEN=1142006,SHA='973c7c1a8332196dd4840a4832a334e23bb2df2e7d748507c9ef081ef4f54764',MIRROR='https://cdn.jsdelivr.net/gh/rg92j89z2h-art/shifen-physics@c282ad5438e836bd80e823b2f4aa43acee0447e3/';
  var box=document.getElementById('offlineBoot'),st=document.getElementById('bootStatus'),bar=document.getElementById('bootBar'),btn=document.getElementById('bootRetry');
- var parts=[],done=0,next=0,dead=false,started=false,mirrorUsed=false,canHash=!!(window.crypto&&crypto.subtle&&window.TextEncoder);
+ var parts=[],done=0,next=0,dead=false,started=false,mirrorUsed=false,gen=0,canHash=!!(window.crypto&&crypto.subtle&&window.TextEncoder);
  var sources=canHash?['',MIRROR]:[''];
  function show(t){if(!started)st.textContent=t}
  function fail(code){if(started)return;dead=true;show('没有加载完整（'+code+'）。点下面的按钮会接着加载，不用从头来。');btn.style.display='block'}
- function get(i,n){
-  if(dead)return;
+ function get(i,n,g){
+  if(dead||g!==gen||parts[i]!==undefined)return;
   if(n>=6){fail('网络 '+done+'/'+N);return}
   var src=sources[n%sources.length],x=new XMLHttpRequest(),over=false;
-  function bad(){if(over)return;over=true;setTimeout(function(){get(i,n+1)},400*(n+1))}
+  function bad(){if(over)return;over=true;setTimeout(function(){get(i,n+1,g)},400*(n+1))}
   x.open('GET',src+DIR+i+'.txt');x.timeout=12000+6000*n;
-  x.onload=function(){if(over)return;if(x.status===200&&x.responseText){over=true;parts[i]=x.responseText;if(src)mirrorUsed=true;done++;bar.style.width=Math.round(done/N*100)+'%';show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N)verify();else pump()}else bad()};
+  x.onload=function(){if(over)return;if(g!==gen||parts[i]!==undefined){over=true;return}if(x.status===200&&x.responseText){over=true;parts[i]=x.responseText;if(src)mirrorUsed=true;done++;bar.style.width=Math.round(done/N*100)+'%';show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N)verify();else pump()}else bad()};
   x.onerror=x.ontimeout=x.onabort=bad;x.send()
  }
- function pump(){while(next<N&&parts[next]!==undefined)next++;if(next<N)get(next++,0)}
- function start(){dead=false;btn.style.display='none';next=0;show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N){verify();return}for(var k=0;k<4;k++)pump()}
+ function pump(){while(next<N&&parts[next]!==undefined)next++;if(next<N)get(next++,0,gen)}
+ function start(){gen++;dead=false;btn.style.display='none';next=0;show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N){verify();return}for(var k=0;k<4;k++)pump()}
  function reset(code){parts=[];done=0;bar.style.width='0';fail(code)}
  function verify(){
   var code=parts.join('');
