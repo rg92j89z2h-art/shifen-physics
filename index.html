@@ -170,32 +170,8 @@ footer #tools input[hidden]{display:none!important}
 #view .level11 b{display:inline-block;margin-right:6px}
 #view #one10{font:inherit;min-height:92px;padding:12px;font-size:17px}
 </style><meta name="theme-color" content="#f5f7f4"><link rel="apple-touch-icon" href="logo.png"><meta name="apple-mobile-web-app-capable" content="yes"><style>
-#offlineBoot{display:block;max-width:520px;margin:auto;text-align:left;padding:16px;color:#163741;font:16px/1.6 system-ui,sans-serif}
 #offlineBoot[hidden],#offlineBoot:not([hidden])~header,#offlineBoot:not([hidden])~main{display:none!important}
-#offlineBoot .first{padding:18px;border-radius:17px;background:#0b4645;color:white}
-#offlineBoot .first b{color:#dafa9f;font-size:14px}
-#offlineBoot h1{font-size:24px;line-height:1.35;margin:5px 0 9px;color:white}
-#offlineBoot p{margin:5px 0;color:inherit}
-#offlineBoot form{padding:0 14px 16px;background:white;border-radius:16px;margin-top:14px;counter-reset:points}
-#offlineBoot .qTitle{padding-top:20px;color:#067464;font-weight:700}
-#offlineBoot .qTitle:not(:first-of-type){border-top:1px solid #d2e1db;margin-top:20px}
-#offlineBoot .qText{margin:6px 0 12px;font-size:17px;font-weight:600}
-#offlineBoot .pick{display:block;border-radius:12px;border:1px solid #c6d8d4;padding:11px 12px;margin:8px 0;color:#18524d;font-size:16px;cursor:pointer}
-#offlineBoot input[type=radio],#offlineBoot input[type=checkbox]{position:absolute;width:1px;height:1px;margin:0;padding:0;opacity:0;pointer-events:none}
-#offlineBoot input:checked+.pick{background:#e1f3ea;border:2px solid #007361;padding:10px 11px;font-weight:700}
-#offlineBoot input:focus-visible+label{outline:2px solid #067464}
-#offlineBoot .right:checked{counter-increment:points}
-#offlineBoot .finish,#offlineBoot .summary,#offlineBoot .review,#offlineBoot .choice,#offlineBoot .retry,#offlineBoot .mark{display:none}
-#offlineBoot .finish,#offlineBoot .retry{border:0;font-size:17px;text-align:center;color:#fff;background:#00695b;width:100%;padding:12px;border-radius:12px;margin:16px 0 0;font-weight:bold;cursor:pointer}
-#offlineBoot .wait{padding:16px 0 0;color:#51716c}
-#offlineBoot .summary{padding:12px 0;font-size:22px;font-weight:bold}
-#offlineBoot .summary:after{content:counter(points) " / 5 题"}
-#offlineBoot .review{padding:16px 0;border-top:1px solid #d6e1dc}
-#offlineBoot .mark{color:#9d4423;font-weight:700}
-#offlineBoot .mark.ok{color:#007361}
-#offlineBoot .hint{font-size:14px;color:#546d72;margin-top:15px}
-#offlineBoot .answered{color:#096856;font-weight:600}
-#offlineBoot #fx00:checked~.review .sfx00{display:block}#offlineBoot #fx01:checked~.review .sfx01{display:block}#offlineBoot #fx02:checked~.review .sfx02{display:block}#offlineBoot .q0.right:checked~.review .ok0,#offlineBoot .q0.other:checked~.review .no0{display:block}#offlineBoot #fx10:checked~.review .sfx10{display:block}#offlineBoot #fx11:checked~.review .sfx11{display:block}#offlineBoot #fx12:checked~.review .sfx12{display:block}#offlineBoot .q1.right:checked~.review .ok1,#offlineBoot .q1.other:checked~.review .no1{display:block}#offlineBoot #fx20:checked~.review .sfx20{display:block}#offlineBoot #fx21:checked~.review .sfx21{display:block}#offlineBoot #fx22:checked~.review .sfx22{display:block}#offlineBoot .q2.right:checked~.review .ok2,#offlineBoot .q2.other:checked~.review .no2{display:block}#offlineBoot #fx30:checked~.review .sfx30{display:block}#offlineBoot #fx31:checked~.review .sfx31{display:block}#offlineBoot #fx32:checked~.review .sfx32{display:block}#offlineBoot .q3.right:checked~.review .ok3,#offlineBoot .q3.other:checked~.review .no3{display:block}#offlineBoot #fx40:checked~.review .sfx40{display:block}#offlineBoot #fx41:checked~.review .sfx41{display:block}#offlineBoot #fx42:checked~.review .sfx42{display:block}#offlineBoot .q4.right:checked~.review .ok4,#offlineBoot .q4.other:checked~.review .no4{display:block}#offlineBoot .q0:checked~.q1:checked~.q2:checked~.q3:checked~.q4:checked~.finish{display:block}#offlineBoot .q0:checked~.q1:checked~.q2:checked~.q3:checked~.q4:checked~.wait{display:none}#offlineBoot #finishCheck:checked~.q0:checked~.q1:checked~.q2:checked~.q3:checked~.q4:checked~.summary{display:block}#offlineBoot #finishCheck:checked~.q0:checked~.q1:checked~.q2:checked~.q3:checked~.q4:checked~.review{display:block}#offlineBoot #finishCheck:checked~.q0:checked~.q1:checked~.q2:checked~.q3:checked~.q4:checked~.retry{display:block}#offlineBoot #finishCheck:checked~label.finish,#offlineBoot #finishCheck:checked~.qText,#offlineBoot #finishCheck:checked~.qTitle,#offlineBoot #finishCheck:checked~.pick{display:none!important}#offlineBoot #finishCheck:checked~input{visibility:hidden}</style></head><body><section id="offlineBoot"><div class="first"><b>拾分物理　/　离线练习</b><h1>物理小测 · 5 道题</h1><p id="bootStatus">当前浏览器未运行完整程序。可在这里做题和批改，本轮不保存记录。</p></div><form autocomplete="off"><input type="checkbox" id="finishCheck" tabindex="-1"><div class="qTitle">第 1 题 · 输电线损耗</div><div class="qText">输电线总电阻为 2 Ω，电流为 2 A。线路损耗的功率是多少？</div><input id="fx00" name="qa0" type="radio" class="q0 other"><label class="pick" for="fx00">A　4 W</label><input id="fx01" name="qa0" type="radio" class="q0 right"><label class="pick" for="fx01">B　8 W</label><input id="fx02" name="qa0" type="radio" class="q0 other"><label class="pick" for="fx02">C　16 W</label><div class="qTitle">第 2 题 · 动量变化量</div><div class="qText">向右为正。3 kg 小球以 6 m/s 向左运动，碰墙后以 2 m/s 向右反弹。动量变化量是多少？</div><input id="fx10" name="qa1" type="radio" class="q1 right"><label class="pick" for="fx10">A　+24 kg·m/s</label><input id="fx11" name="qa1" type="radio" class="q1 other"><label class="pick" for="fx11">B　−12 kg·m/s</label><input id="fx12" name="qa1" type="radio" class="q1 other"><label class="pick" for="fx12">C　−24 kg·m/s</label><div class="qTitle">第 3 题 · 图线斜率</div><div class="qText">横轴是电流，纵轴是电压。电流从 4 A 增至 8 A 时，电压从 24 V 降至 4 V。直线的斜率是多少？</div><input id="fx20" name="qa2" type="radio" class="q2 other"><label class="pick" for="fx20">A　+5 V/A</label><input id="fx21" name="qa2" type="radio" class="q2 other"><label class="pick" for="fx21">B　−4 V/A</label><input id="fx22" name="qa2" type="radio" class="q2 right"><label class="pick" for="fx22">C　−5 V/A</label><div class="qTitle">第 4 题 · 摩擦力方向</div><div class="qText">水平传送带向右运动，速率为 2 m/s。箱子在带上向右滑动，对地速率为 5 m/s。箱子受到的滑动摩擦力指向哪里？</div><input id="fx30" name="qa3" type="radio" class="q3 other"><label class="pick" for="fx30">A　向右</label><input id="fx31" name="qa3" type="radio" class="q3 right"><label class="pick" for="fx31">B　向左</label><input id="fx32" name="qa3" type="radio" class="q3 other"><label class="pick" for="fx32">C　摩擦力为零</label><div class="qTitle">第 5 题 · 理想气体</div><div class="qText">一定质量的理想气体保持温度不变，体积减小到原来的一半。压强如何变化？</div><input id="fx40" name="qa4" type="radio" class="q4 right"><label class="pick" for="fx40">A　变为原来的 2 倍</label><input id="fx41" name="qa4" type="radio" class="q4 other"><label class="pick" for="fx41">B　变为原来的一半</label><input id="fx42" name="qa4" type="radio" class="q4 other"><label class="pick" for="fx42">C　保持不变</label><div class="wait">完成全部 5 道题后即可交卷。</div><label class="finish" for="finishCheck">交卷并批改</label><div class="summary">答对 </div><div class="review"><b>第 1 题 · 输电线损耗</b><p>输电线总电阻为 2 Ω，电流为 2 A。线路损耗的功率是多少？</p><span class="choice sfx00">你的选择　A　4 W</span><span class="choice sfx01">你的选择　B　8 W</span><span class="choice sfx02">你的选择　C　16 W</span><span class="mark ok ok0">答对了</span><span class="mark no0">需要订正</span><p class="answered">答案　B　8 W</p><p>电流乘电阻得到的是电压降。发热功率还要再乘一次电流，P = I²R = 2² × 2 W = 8 W。</p></div><div class="review"><b>第 2 题 · 动量变化量</b><p>向右为正。3 kg 小球以 6 m/s 向左运动，碰墙后以 2 m/s 向右反弹。动量变化量是多少？</p><span class="choice sfx10">你的选择　A　+24 kg·m/s</span><span class="choice sfx11">你的选择　B　−12 kg·m/s</span><span class="choice sfx12">你的选择　C　−24 kg·m/s</span><span class="mark ok ok1">答对了</span><span class="mark no1">需要订正</span><p class="answered">答案　A　+24 kg·m/s</p><p>初速度向左，记作 −6 m/s。用末动量减初动量，Δp = 3 × [2 − (−6)] = +24 kg·m/s。</p></div><div class="review"><b>第 3 题 · 图线斜率</b><p>横轴是电流，纵轴是电压。电流从 4 A 增至 8 A 时，电压从 24 V 降至 4 V。直线的斜率是多少？</p><span class="choice sfx20">你的选择　A　+5 V/A</span><span class="choice sfx21">你的选择　B　−4 V/A</span><span class="choice sfx22">你的选择　C　−5 V/A</span><span class="mark ok ok2">答对了</span><span class="mark no2">需要订正</span><p class="answered">答案　C　−5 V/A</p><p>斜率是纵轴变化量除以横轴变化量。(4 − 24) ÷ (8 − 4) = −5 V/A。电流增大而电压降低，负号符合趋势。</p></div><div class="review"><b>第 4 题 · 摩擦力方向</b><p>水平传送带向右运动，速率为 2 m/s。箱子在带上向右滑动，对地速率为 5 m/s。箱子受到的滑动摩擦力指向哪里？</p><span class="choice sfx30">你的选择　A　向右</span><span class="choice sfx31">你的选择　B　向左</span><span class="choice sfx32">你的选择　C　摩擦力为零</span><span class="mark ok ok3">答对了</span><span class="mark no3">需要订正</span><p class="answered">答案　B　向左</p><p>站在传送带上看，箱子以 3 m/s 向右滑。滑动摩擦力阻碍相对滑动，因此箱子受到向左的摩擦力。</p></div><div class="review"><b>第 5 题 · 理想气体</b><p>一定质量的理想气体保持温度不变，体积减小到原来的一半。压强如何变化？</p><span class="choice sfx40">你的选择　A　变为原来的 2 倍</span><span class="choice sfx41">你的选择　B　变为原来的一半</span><span class="choice sfx42">你的选择　C　保持不变</span><span class="mark ok ok4">答对了</span><span class="mark no4">需要订正</span><p class="answered">答案　A　变为原来的 2 倍</p><p>气体质量和温度不变，压强与体积的乘积不变。体积减半，压强需加倍。</p></div><button class="retry" type="reset">清空本轮并重做</button></form><div class="hint">如需每日计划、错因诊断和复测，请使用支持本地 HTML 与 JavaScript 的浏览器打开同一文件。</div></section><header><div class="brand"><i>φ</i>拾分 <small>江苏高三物理</small></div><div id="mode"></div></header>
+</style></head><body><section id="offlineBoot"><style>#offlineBoot{max-width:420px;margin:22vh auto 0;padding:0 24px;text-align:center;color:#163741;font:17px/1.6 system-ui,sans-serif}#offlineBoot h1{font-size:24px;margin:0 0 14px;color:#0b4645}#offlineBoot .track{height:8px;border-radius:8px;background:#d5e4df;overflow:hidden;margin:0 0 14px}#bootBar{height:100%;width:0;background:#07685e;transition:width .2s}#bootRetry{display:none;width:100%;margin-top:16px;padding:14px;border:0;border-radius:12px;background:#07685e;color:#fff;font:600 18px system-ui,sans-serif}</style><h1>拾分物理</h1><div class="track"><div id="bootBar"></div></div><p id="bootStatus">正在加载完整版</p><p style="font-size:14px;color:#526e6c;margin:0">第一次打开可能要等十几秒</p><noscript><p>当前应用不支持这个网页，请用微信扫码打开。</p></noscript><button id="bootRetry" type="button">继续加载</button></section><header><div class="brand"><i>φ</i>拾分 <small>江苏高三物理</small></div><div id="mode"></div></header>
 <main><div id="warning" role="status"></div><div class="hero" id="hero"></div><nav id="nav"></nav><div id="view"></div><footer>记录只保存在当前浏览器。请固定用同一个浏览器打开，换手机或清理浏览器前先备份记录。<div id="tools" class="bar"></div></footer></main>
 <input id="local" type="file" accept=".pdf,image/jpeg,image/png,image/webp" onchange="localFile(this)"><dialog id="modal"></dialog><div id="toast" hidden role="status"></div><div id="print"></div>
 <script>
@@ -213,8 +189,38 @@ footer #tools input[hidden]{display:none!important}
  add(String.prototype,'matchAll',function(r){var a=[],m,g=new RegExp(r.source,r.flags);while((m=g.exec(this))){a.push(m);if(!m[0])g.lastIndex++}return a});
  var dlg=document.getElementById('modal');
  if(!dlg.showModal){dlg.showModal=function(){this.setAttribute('open','');this.style.display='block';this.open=true};dlg.close=function(){this.removeAttribute('open');this.style.display='none';this.open=false};dlg.close()}
- var status=document.getElementById('bootStatus');
- status.textContent='正在载入拾分 V15。若未切换到首页，可先做下方小测，本轮不保存记录。';
- window.addEventListener('error',function(e){if(!document.getElementById('offlineBoot').hidden)status.textContent='完整程序启动失败（'+((e.error&&e.error.name)||'加载异常')+'）。仍可完成下方小测，本轮不保存记录。'});
 })();
-</script><script src="app.js?v=15.1"></script></body></html>
+</script><script>(function(){
+ var N=16,DIR='parts/973c7c1a8332/',LEN=1142006,SHA='973c7c1a8332196dd4840a4832a334e23bb2df2e7d748507c9ef081ef4f54764',MIRROR='https://cdn.jsdelivr.net/gh/rg92j89z2h-art/shifen-physics@c282ad5438e836bd80e823b2f4aa43acee0447e3/';
+ var box=document.getElementById('offlineBoot'),st=document.getElementById('bootStatus'),bar=document.getElementById('bootBar'),btn=document.getElementById('bootRetry');
+ var parts=[],done=0,next=0,dead=false,started=false,mirrorUsed=false,canHash=!!(window.crypto&&crypto.subtle&&window.TextEncoder);
+ var sources=canHash?['',MIRROR]:[''];
+ function show(t){if(!started)st.textContent=t}
+ function fail(code){if(started)return;dead=true;show('没有加载完整（'+code+'）。点下面的按钮会接着加载，不用从头来。');btn.style.display='block'}
+ function get(i,n){
+  if(dead)return;
+  if(n>=6){fail('网络 '+done+'/'+N);return}
+  var src=sources[n%sources.length],x=new XMLHttpRequest(),over=false;
+  function bad(){if(over)return;over=true;setTimeout(function(){get(i,n+1)},400*(n+1))}
+  x.open('GET',src+DIR+i+'.txt');x.timeout=12000+6000*n;
+  x.onload=function(){if(over)return;if(x.status===200&&x.responseText){over=true;parts[i]=x.responseText;if(src)mirrorUsed=true;done++;bar.style.width=Math.round(done/N*100)+'%';show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N)verify();else pump()}else bad()};
+  x.onerror=x.ontimeout=x.onabort=bad;x.send()
+ }
+ function pump(){while(next<N&&parts[next]!==undefined)next++;if(next<N)get(next++,0)}
+ function start(){dead=false;btn.style.display='none';next=0;show('正在加载完整版 '+Math.round(done/N*100)+'%');if(done===N){verify();return}for(var k=0;k<4;k++)pump()}
+ function reset(code){parts=[];done=0;bar.style.width='0';fail(code)}
+ function verify(){
+  var code=parts.join('');
+  if(code.length!==LEN){reset('校验');return}
+  if(!canHash){run(code);return}
+  crypto.subtle.digest('SHA-256',new TextEncoder().encode(code)).then(function(b){var h=Array.prototype.map.call(new Uint8Array(b),function(v){return('0'+v.toString(16)).slice(-2)}).join('');if(h===SHA)run(code);else reset('校验')},function(){if(mirrorUsed)reset('校验');else run(code)})
+ }
+ function run(code){
+  var err='';function on(e){err=(e.error&&(e.error.name+' '+e.error.message))||e.message||'未知'}
+  window.addEventListener('error',on);var s=document.createElement('script');s.textContent=code;document.body.appendChild(s);window.removeEventListener('error',on);
+  if(box.hidden){started=true;parts=[]}else{done=N;fail('程序 '+String(err).slice(0,80))}
+ }
+ document.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&!t.getAttribute('data-alt')){var m=/fig\/p\d+\.webp$/.exec(t.src);if(m){t.setAttribute('data-alt','1');t.src=MIRROR+m[0]}}},true);
+ btn.onclick=start;start();
+})();
+</script></body></html>
